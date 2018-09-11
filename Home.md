@@ -1,0 +1,1 @@
+Welcome to the samantha_schneider_gdf2018_assignment1 wiki!
