@@ -1,0 +1,1 @@
+I did not run into many issues when attempting to download the programs. However, I did have trouble figuring out how to create new repositories and scenes. Tutorials would be extremely beneficial. One other problem I ran into when downloading these programs is that they are not running extremely fast on my computer. That could be because of the quality of my computer however.  
